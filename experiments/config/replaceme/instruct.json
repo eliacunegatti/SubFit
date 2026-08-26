@@ -1,0 +1,45 @@
+{
+  "method": "replaceme",
+  "split": "instruct",
+  "models": [
+    "meta-llama/Llama-3.2-3B-Instruct",
+    "Qwen/Qwen3-4B-Instruct-2507",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "deepseek-ai/deepseek-llm-7b-chat",
+    "meta-llama/Llama-3.1-8B-Instruct"
+  ],
+  "sparsities": [
+    "0.125",
+    "0.20",
+    "0.25",
+    "0.30",
+    "0.375"
+  ],
+  "eval_seq_len": 2048,
+  "runs": [
+    {
+      "name": "lstsq",
+      "results_csv": "replaceme_lstsq_instruct_results.csv",
+      "parameters": {},
+      "model_configs": {
+        "meta-llama/Llama-3.2-3B-Instruct": "experiments/config/replaceme/reproduce/Replace_Me_pipeline_lstsq_llama3_2_3b_instruct.yaml",
+        "Qwen/Qwen3-4B-Instruct-2507": "experiments/config/replaceme/reproduce/Replace_Me_pipeline_lstsq_qwen3_4b_instruct.yaml",
+        "Qwen/Qwen2.5-7B-Instruct": "experiments/config/replaceme/reproduce/Replace_Me_pipeline_lstsq_qwen2_5_7b_instruct.yaml",
+        "deepseek-ai/deepseek-llm-7b-chat": "experiments/config/replaceme/reproduce/Replace_Me_pipeline_lstsq_deeepseek_instruct.yaml",
+        "meta-llama/Llama-3.1-8B-Instruct": "experiments/config/replaceme/reproduce/Replace_Me_pipeline_lstsq_llama3_1_8b_instruct.yaml"
+      }
+    },
+    {
+      "name": "cosine",
+      "results_csv": "replaceme_cosine_instruct_results.csv",
+      "parameters": {},
+      "model_configs": {
+        "meta-llama/Llama-3.2-3B-Instruct": "experiments/config/replaceme/reproduce_cosine/Replace_Me_pipeline_lstsq_llama3_2_3b_instruct.yaml",
+        "Qwen/Qwen3-4B-Instruct-2507": "experiments/config/replaceme/reproduce_cosine/Replace_Me_pipeline_lstsq_qwen3_4b_instruct.yaml",
+        "Qwen/Qwen2.5-7B-Instruct": "experiments/config/replaceme/reproduce_cosine/Replace_Me_pipeline_lstsq_qwen2_5_7b_instruct.yaml",
+        "deepseek-ai/deepseek-llm-7b-chat": "experiments/config/replaceme/reproduce_cosine/Replace_Me_pipeline_lstsq_deeepseek_instruct.yaml",
+        "meta-llama/Llama-3.1-8B-Instruct": "experiments/config/replaceme/reproduce_cosine/Replace_Me_pipeline_lstsq_llama3_1_8b_instruct.yaml"
+      }
+    }
+  ]
+}

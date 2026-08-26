@@ -1,0 +1,19 @@
+method: "lstsq"
+model_path: "deepseek-ai/deepseek-llm-7b-base"
+dataset: "slimpajama"
+dataset_column: "text"
+batch_size: 8
+max_length: 1024
+dataset_size: 8000
+dataset_subset: "train"
+use_4bit: False
+save_path: null
+min_distance_layer: 10
+save_transform_only: False
+diag: False # whether to force the LT to be a diagonal matrix
+alpha: 0 # regularization factor (use Ridge regularization)
+distances_path: null
+num_A: 1
+layers_to_skip: 8
+merge_consecutive: True 
+  

@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#local
+.DS_Store
+.vscode/
+llm_weights/
+output_models/
+*.codex

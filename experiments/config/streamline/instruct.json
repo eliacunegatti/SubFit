@@ -1,0 +1,38 @@
+{
+  "method": "streamline",
+  "split": "instruct",
+  "models": [
+    "meta-llama/Llama-3.2-3B-Instruct",
+    "Qwen/Qwen3-4B-Instruct-2507",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "deepseek-ai/deepseek-llm-7b-chat",
+    "meta-llama/Llama-3.1-8B-Instruct"
+  ],
+  "sparsities": [
+    "0.125",
+    "0.20",
+    "0.25",
+    "0.30",
+    "0.375"
+  ],
+  "eval_seq_len": 2048,
+  "runs": [
+    {
+      "name": "block",
+      "mode": "mseloss",
+      "results_csv": "streamline_block_instruct_results.csv",
+      "parameters": {
+        "train_num_data": 8000
+      }
+    },
+    {
+      "name": "ffn",
+      "mode": "mseloss",
+      "results_csv": "streamline_ffn_instruct_results.csv",
+      "parameters": {
+        "lightweight_kind": "ffn",
+        "train_num_data": 8000
+      }
+    }
+  ]
+}

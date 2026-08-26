@@ -1,0 +1,13 @@
+{
+  "method": "dense",
+  "split": "base",
+  "models": [
+    "meta-llama/Llama-3.2-3B",
+    "Qwen/Qwen3-4B",
+    "deepseek-ai/deepseek-llm-7b-base",
+    "meta-llama/Llama-3.1-8B",
+    "Qwen/Qwen3-8B"
+  ],
+  "results_csv": "dense_base_results.csv",
+  "eval_seq_len": 2048
+}

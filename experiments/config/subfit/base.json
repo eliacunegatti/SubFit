@@ -1,0 +1,38 @@
+{
+  "method": "subfit",
+  "split": "base",
+  "models": [
+    "meta-llama/Llama-3.2-3B",
+    "Qwen/Qwen3-4B",
+    "deepseek-ai/deepseek-llm-7b-base",
+    "meta-llama/Llama-3.1-8B",
+    "Qwen/Qwen3-8B"
+  ],
+  "sparsities": [
+    "0.125",
+    "0.20",
+    "0.25",
+    "0.30",
+    "0.375"
+  ],
+  "runs": [
+    {
+      "name": "default",
+      "results_csv": "subfit_base_results.csv",
+      "eval_seq_len": 2048,
+      "parameters": {
+        "pass0_attn_score_kind": "impact",
+        "pass0_attn_samples": 256,
+        "attn_repl_rank": 256,
+        "attn_repl_ridge": 1e-4,
+        "pass1_score_kind": "shared_impact_fit",
+        "pass1_score_samples": 128,
+        "calib_seq_len": 1024,
+        "calib_total_samples": 8000,
+        "seed": 42,
+        "mlp_repl_rank": 4096,
+        "mlp_repl_ridge": 3e-4
+      }
+    }
+  ]
+}
